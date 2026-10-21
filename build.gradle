@@ -23,7 +23,7 @@ dependencies {
 }
 
 group = 'com.dialogueguard'
-version = '0.1.1'
+version = '0.1.2'
 sourceCompatibility = '11'
 
 tasks.withType(JavaCompile) {
